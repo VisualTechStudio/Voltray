@@ -3,7 +3,7 @@
 <img src="./logo.png" width="200" />
 <h1>Voltray</h1>
 
-**Volt + Tray**
+**Volt + Tray ———— Voltray For Windows**
 
 **在系统托盘中轻松查看 Windows 蓝牙设备电量**
 
@@ -47,7 +47,20 @@ Voltray 是一款面向 Windows 的蓝牙设备电量查看工具，使用 **.NE
 | Xbox Wireless Controller | Windows 蓝牙电池信息 | 当前电量、历史记录 |
 | OPPO Enco Free3 | HeyTap SPP | 左耳、右耳、充电仓及历史统计 |
 | OnePlus Ace 3 Pro | Windows 已连接设备 + Phone Link | 手机电量与充电状态 |
-| OnePlus / realme 耳机 | HeyTap SPP | 与 OPPO 耳机共用组件电量读取路径 |
+
+### 1.3 已实现但未验证的场景
+| 品牌 | 类型 | 系列 |
+|------|------|------|
+| Apple | iPhone / iPad | 数字标准版 / Mini / Air / Pro(Max) / Duo |
+| Apple | AirPods | 数字标准版 / Pro / Max |
+| Apple | 妙控 | 鼠标 / 板 / 键盘 |
+| OPPO / OnePlus | 手机 / 平板 | 旗舰数字 / Reno / K / A / Find N / Find X / Ace(V) / Turbo |
+| vivo / iQOO | 手机 / 平板 | 旗舰数字 / S / X Fold(Flip) / T / Nex / Neo / U / X / Y / Z |
+| vivo / iQOO | 耳机 | TWS数字标准版 / Air / i / e / Pro / Clip / Air Pro |
+| OPPO | 耳机 | Air / X / R / Clip / Buds 系列 |
+| OnePlus | 耳机 | Buds Pro / Nord Buds / Bullets Wireless 系列 |
+| realme | 耳机 | Buds Air / Buds T / Buds Wireless / DIZO 系列 |
+| - | - | - | 
 
 > 上表仅代表当前已验证或已接入的场景，不代表所有同品牌设备都使用相同的蓝牙协议。
 
