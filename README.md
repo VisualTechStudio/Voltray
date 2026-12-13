@@ -1,9 +1,10 @@
 <div align="center">
   
 <img src="./logo.png" width="200" />
-<h1>Voltray For Windows</h1>
+<h1>Voltray</h1>
 
 **Volt + Tray**
+
 **在系统托盘中轻松查看 Windows 蓝牙设备电量**
 
 [![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
